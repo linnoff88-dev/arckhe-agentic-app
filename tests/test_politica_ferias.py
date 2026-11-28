@@ -1,4 +1,4 @@
-"""Pilar 6: a política É o código. Mudou um número do manual, algum teste aqui quebra."""
+"""Pilar 6: a política é o código. Mudou um número do manual, algum teste aqui quebra."""
 import unittest
 
 from agentic_app.policies import ferias as F

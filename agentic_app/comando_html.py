@@ -174,7 +174,7 @@ def render_agentes_html(d: dict, uid: str, agora: str = "") -> str:
     ctl, c = t["controle"], t["custo"]
     integra = ctl["corrente_integra"]
     controle = (f'<div class="kpis" style="margin:0">'
-                + kpi("Corrente do audit", "ÍNTEGRA" if integra else "QUEBRADA", f'{ctl["linhas_audit"]} linhas',
+                + kpi("Corrente do audit", "íNTEGRA" if integra else "QUEBRADA", f'{ctl["linhas_audit"]} linhas',
                       tom="ok" if integra else "critico")
                 + kpi("Ações externas com aprovação", f'{_f(ctl["pct_com_aprovacao"])}<small>%</small>',
                       f'{ctl["acoes_com_aprovacao"]} de {ctl["acoes_externas"]}',

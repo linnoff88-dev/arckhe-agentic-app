@@ -1,5 +1,5 @@
 {
-  "_aviso": "Perguntas abertas, NÃO críticas. Aqui busca por texto (tipo RAG) é aceitável. Regras com número moram em policies/.",
+  "_aviso": "Perguntas abertas, NãO críticas. Aqui busca por texto (tipo RAG) é aceitável. Regras com número moram em policies/.",
   "itens": [
     {"pergunta": "Como funciona o home office?", "resposta": "Combine os dias com a sua liderança; o padrão da Empresa Exemplo é 2 dias por semana no escritório.", "tags": ["home", "office", "remoto", "escritorio"]},
     {"pergunta": "Onde vejo meu holerite?", "resposta": "No portal de pessoas, menu Documentos > Holerites.", "tags": ["holerite", "salario", "contracheque", "pagamento"]},

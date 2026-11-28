@@ -5,7 +5,7 @@ Cada passo tem o que fazer, o arquivo que muda e como saber que deu certo.
 ## Passo 1 — Rodar o exemplo como está
 
 ```bash
-git clone https://github.com/inematds/agentic-app && cd agentic-app
+git clone https://github.com/linnoff88-dev/agentic-app && cd agentic-app
 bash tests/run.sh             # última linha: OK
 python3 -m agentic_app.demo   # gera saida/relatorio.html
 python3 -m agentic_app.serve  # http://127.0.0.1:8765

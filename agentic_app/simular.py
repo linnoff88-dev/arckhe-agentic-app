@@ -132,7 +132,7 @@ def main():
         (pasta / arq).unlink(missing_ok=True)
     app, fim, c = simular(pasta, args.semanas)
     agora = fim.isoformat(timespec="minutes")
-    print(f"Simulação de {args.semanas} semanas (FICTÍCIA, relógio simulado) gravada em {pasta}/")
+    print(f"Simulação de {args.semanas} semanas (FICTíCIA, relógio simulado) gravada em {pasta}/")
     print(f"  {c['execucoes']} execuções ok · {c['falhas']} falhas · {c['negados']} negados · {c['bloqueados']} bloqueados "
           f"por pausa · {c['aprovadas']} aprovadas · {c['rejeitadas']} rejeitadas · {len(app.fila.pendentes())} pendentes")
     print(f"  audit: {len(app.audit.ler())} linhas, corrente íntegra: {app.audit.verificar_corrente()}")

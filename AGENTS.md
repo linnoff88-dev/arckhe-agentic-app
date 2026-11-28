@@ -12,7 +12,7 @@ determinístico, humano aprova ações, política em código testado, audit por 
 - Mudou workflow ou política: rode `bash tests/run.sh` (última linha `OK`) e `bash tests/prova_mutacao.sh`.
 - Texto em pt-BR; README e guia em PT/EN/ES. Exemplo é fictício e sem marca de terceiros.
 - Versão em `VERSION` (semver `X.YY.ZZ`, só zera os de baixo quando o major muda) + `CHANGELOG.md`.
-- Commits com autor `inematds <inematds@gmail.com>`.
+- Commits com autor `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Mapa rápido
 

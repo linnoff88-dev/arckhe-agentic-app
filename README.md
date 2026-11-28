@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Agentic App](guia/assets/banner.jpg)](https://inematds.github.io/agentic-app/guia/)
+[![Agentic App](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/agentic-app/guia/)
 
 ## O que é
 
@@ -10,12 +10,12 @@ O agentic-app é um framework em Python para empresas construírem apps de IA a 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/agentic-app/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/agentic-app/guia/**
 
 ## Em 2 minutos
 
 ```bash
-git clone https://github.com/inematds/agentic-app
+git clone https://github.com/linnoff88-dev/agentic-app
 cd agentic-app
 bash tests/run.sh                 # 104 checks, sem rede -> última linha OK
 python3 -m agentic_app.demo       # roda os 5 workflows, gera saida/relatorio.html e saida/executivo.html
@@ -155,14 +155,14 @@ barra, num dia, numa fatia ou num cartão acrescenta o filtro e o detalhe mostra
 
 ## Onde ele se encaixa
 
-O agentic-app é a camada **app + workflows de negócio**. Ele não substitui os outros dois kits INEMA, se apoia neles:
+O agentic-app é a camada **app + workflows de negócio**. Ele não substitui os outros dois kits ARCKHé AI, se apoia neles:
 
-- **[agentic-starter](https://github.com/inematds/agentic-starter)** ([guia](https://inematds.github.io/agentic-starter/guia/)) — o agente da empresa em arquivos: identidade, skills, regras e medição. Responde "**quem** é o agente e como ele trabalha aqui".
-- **[inema-agent-runtime](https://github.com/inematds/inema-agent-runtime)** ([guia](https://inematds.github.io/inema-agent-runtime/guia/)) — como os agentes descobrem, conectam e usam as ferramentas que você já tem. Responde "**por onde** o agente chega nas ferramentas".
+- **[agentic-starter](https://github.com/linnoff88-dev/agentic-starter)** ([guia](https://linnoff88-dev.github.io/agentic-starter/guia/)) — o agente da empresa em arquivos: identidade, skills, regras e medição. Responde "**quem** é o agente e como ele trabalha aqui".
+- **[arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-agent-runtime)** ([guia](https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/)) — como os agentes descobrem, conectam e usam as ferramentas que você já tem. Responde "**por onde** o agente chega nas ferramentas".
 - **agentic-app** (este) — a aplicação que a pessoa de negócio usa: tela, workflow fixo, política em código, aprovação e auditoria. Responde "**que resultado** a empresa ganha e como isso roda todo dia".
 
 ## Licença
 
 MIT. Dados, pessoas e manual de RH do exemplo são fictícios.
 
-INEMA.CLUB · https://inema.club
+ARCKHé AI.CLUB · https://linnoff88-dev.github.io

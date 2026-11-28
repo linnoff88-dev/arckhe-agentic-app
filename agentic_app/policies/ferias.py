@@ -1,6 +1,6 @@
 """Pilar 6 — política vira código testado (não RAG).
 
-Codificação do "Manual de Pessoas da Empresa Exemplo, v3" — FICTÍCIO, só para o
+Codificação do "Manual de Pessoas da Empresa Exemplo, v3" — FICTíCIO, só para o
 app de referência. Não é aconselhamento jurídico nem reflete lei de nenhum país.
 
 Regras (cada número abaixo tem teste em tests/test_politica_ferias.py):

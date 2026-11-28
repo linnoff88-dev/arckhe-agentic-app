@@ -1,7 +1,7 @@
 # Handoff — 2026-10-15 — agentic-app 1.3.0: Centro de Comando (Agent Control Tower + Mission Control)
 
 ## Projeto e escopo
-agentic-app, raiz `~/projetos/agentic-app` (repo inematds/agentic-app). O usuário pediu um "centro de comando" com ações, com duas visões: operação dos agentes (Agent Control Tower) e negócio (Mission Control). Restrições do AGENTS.md: só stdlib, sem rede nos testes, workflow nunca executa ação externa, docs em PT/EN/ES.
+agentic-app, raiz `~/projetos/agentic-app` (repo linnoff88-dev/agentic-app). O usuário pediu um "centro de comando" com ações, com duas visões: operação dos agentes (Agent Control Tower) e negócio (Mission Control). Restrições do AGENTS.md: só stdlib, sem rede nos testes, workflow nunca executa ação externa, docs em PT/EN/ES.
 
 ## Objetivo atual
 Entregue: versão 1.3.0 publicada (commit 2892072, push feito). Critério de pronto: `bash tests/run.sh` com OK na última linha e `prova_mutacao.sh` OK.
@@ -46,7 +46,7 @@ Entregue: versão 1.3.0 publicada (commit 2892072, push feito). Critério de pro
 - Worktrees / branches abertos: nenhum
 
 ## Perguntas abertas e adiados
-- Aberta: publicar a novidade 1.3.0 no portal (inema.club)? — o usuário ainda não pediu
+- Aberta: publicar a novidade 1.3.0 no portal (linnoff88-dev.github.io)? — o usuário ainda não pediu
 
 ## Próxima ação exata
 Nada pendente. Se o usuário pedir: atualizar o portal com a 1.3.0 (skill atualiza-portal; precisa da confirmação dele).

@@ -304,7 +304,7 @@ footer{{color:var(--mut);font-size:.82rem;margin-top:20px}}
 {legenda}</section>
 
 <section class="card"><h2>3 · Controle e risco</h2>
-<div class="num"><div><b class="estado" style="color:{'var(--ok)' if integra else 'var(--bad)'}">{'ÍNTEGRA' if integra else 'QUEBRADA'}</b>
+<div class="num"><div><b class="estado" style="color:{'var(--ok)' if integra else 'var(--bad)'}">{'íNTEGRA' if integra else 'QUEBRADA'}</b>
 <span>corrente de hash ({ctl['linhas_audit']} linhas{'' if integra else f", quebra na linha {ctl['quebra_na_linha']}"})</span></div>
 <div><b style="color:{'var(--ok)' if ctl['pct_com_aprovacao'] >= 100 else 'var(--bad)'}">{_f(ctl['pct_com_aprovacao'])}%</b>
 <span>ações externas com aprovação ({ctl['acoes_com_aprovacao']}/{ctl['acoes_externas']})</span></div></div>
@@ -526,7 +526,7 @@ footer{{color:var(--mut);font-size:.82rem;margin-top:20px}}
 <section class="card largo"><h2>Sinais antecipados</h2><ul class="lista">{sinais}</ul></section>
 {''.join(blocos)}
 <section class="card"><h2>Cenários "e se"</h2><div class="tab"><table><tr><th>Cenário</th><th>Cobertura</th><th>Projeção</th></tr>{cen}</table></div>
-<p><small>Regra: cada conversa 1:1 a mais por semana com alguém que tem meta vencida cobre essa pessoa (100 ÷ pessoas com meta vencida pontos); depois o número segue no ritmo de hoje. É conta da regra, não previsão.</small></p></section>
+<p><small>Regra: cada conversa 1:1 a mais por semana com alguém que tem meta vencida cobre essa pessoa (100 ÷ pessoas com meta vencida pontos); depois o número segue no ritmo de hoje. é conta da regra, não previsão.</small></p></section>
 <section class="card"><h2>Pessoas: engajamento nas últimas semanas</h2><div class="tab"><table><tr><th>Pessoa</th><th>Série</th><th>Ritmo</th><th>Quedas</th></tr>{pessoas}</table></div>
 <p><small>As 6 com pior ritmo. Ritmo = inclinação da reta (mínimos quadrados).</small></p></section>
 </div>

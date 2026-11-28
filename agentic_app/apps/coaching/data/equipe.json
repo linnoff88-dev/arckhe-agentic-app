@@ -1,5 +1,5 @@
 {
-  "_aviso": "Dados FICTÍCIOS para o app de referência. Nomes e e-mails inventados.",
+  "_aviso": "Dados FICTíCIOS para o app de referência. Nomes e e-mails inventados.",
   "data_referencia": "2026-10-15",
   "empresa": "Empresa Exemplo",
   "gestor": {"id": "ana", "nome": "Ana Ribeiro", "email": "ana.ribeiro@exemplo.com", "area": "Operações"},

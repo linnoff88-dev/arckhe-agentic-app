@@ -289,7 +289,7 @@ def resumo_texto(d: dict) -> list:
     r = op["rascunhos"]
     linhas = [f"Resultado: {prin['nome']} = {_fmt(prin['valor'])}{prin['unidade']} "
               f"(meta {_fmt(prin['meta'])}{prin['unidade']}, base {_fmt(prin.get('linha_base', 0))}) -> "
-              f"{'ATINGIU' if prin['atingiu'] else 'NÃO ATINGIU'}"]
+              f"{'ATINGIU' if prin['atingiu'] else 'NãO ATINGIU'}"]
     for m in d["negocio"]["metricas"]:
         if m is not prin:
             linhas.append(f"  {m['nome']}: {_fmt(m['valor'])} {m['unidade']} (meta {_fmt(m['meta'])}) "

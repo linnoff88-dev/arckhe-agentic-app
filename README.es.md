@@ -170,4 +170,4 @@ agentic-app es la capa de **app + workflows de negocio**. No reemplaza a los otr
 
 MIT. Los datos, las personas y el manual de RR. HH. del ejemplo son ficticios.
 
-ARCKHÉ AI.CLUB · https://linnoff88-dev.github.io/arckhe-agentic-app
+ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-agentic-app

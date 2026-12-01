@@ -55,7 +55,7 @@ def estado(a, uid):
 
 NEGADO_HTML = """<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Acesso negado</title>
-<style>:root{{--bg:#0c0c10;--txt:#e9e9ee;--mut:#9a9aa6}}@media (prefers-color-scheme: light){{:root{{--bg:#f6f7f9;
+<style>:root{{--bg:#0a0a14;--txt:#e8e6e0;--mut:#9a97a8}}@media (prefers-color-scheme: light){{:root{{--bg:#0a0a14;
 --txt:#1a1a22;--mut:#5b5b68}}}}body{{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 system-ui;padding:40px 16px}}
 p{{color:var(--mut)}}</style></head><body><h1>Acesso negado</h1><p>{msg}</p>
 <p>Este painel é só para {quem}. A tentativa ficou registrada no audit log.</p></body></html>"""

@@ -40,10 +40,10 @@ def render_html(d: dict) -> str:
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{_e(d['titulo'])} — {_e(d['data'])}</title>
 <style>
-:root{{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;
+:root{{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;
 --ok:#4ade80;--warn:#f59e0b;--bad:#f87171}}
-@media (prefers-color-scheme: light){{:root{{--bg:#f6f7f9;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;
---amb:#a16207;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
+@media (prefers-color-scheme: light){{:root{{--bg:#0a0a14;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;
+--amb:#AA85B1;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
 @media print{{:root{{--bg:#fff;--card:#fff;--line:#ddd;--txt:#111;--mut:#555;--amb:#854d0e;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
 body{{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 Inter,system-ui,sans-serif}}
 main{{max-width:1000px;margin:0 auto;padding:32px 16px}}
@@ -241,10 +241,10 @@ def render_executivo_html(d: dict) -> str:
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Painel executivo — {_e(d['data_referencia'])}</title>
 <style>
-:root{{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;
+:root{{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;
 --ok:#4ade80;--warn:#f59e0b;--bad:#f87171}}
-@media (prefers-color-scheme: light){{:root{{--bg:#f6f7f9;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;
---amb:#a16207;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
+@media (prefers-color-scheme: light){{:root{{--bg:#0a0a14;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;
+--amb:#AA85B1;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
 @media print{{:root{{--bg:#fff;--card:#fff;--line:#ddd;--txt:#111;--mut:#555;--amb:#854d0e;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
 *{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif}}
@@ -485,10 +485,10 @@ def render_tendencias_html(d: dict) -> str:
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tendências — {_e(d['data_referencia'])}</title>
 <style>
-:root{{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;
+:root{{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;
 --ok:#4ade80;--warn:#f59e0b;--bad:#f87171}}
-@media (prefers-color-scheme: light){{:root{{--bg:#f6f7f9;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;
---amb:#a16207;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
+@media (prefers-color-scheme: light){{:root{{--bg:#0a0a14;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;
+--amb:#AA85B1;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
 @media print{{:root{{--bg:#fff;--card:#fff;--line:#ddd;--txt:#111;--mut:#555;--amb:#854d0e;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}}}
 *{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif}}

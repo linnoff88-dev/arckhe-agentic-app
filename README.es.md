@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Agentic App](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/agentic-app/guia/es/)
+[![Agentic App](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agentic-app/guia/es/)
 
 ## Qué es
 
@@ -10,12 +10,12 @@ agentic-app es un framework en Python para que las empresas construyan apps de I
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/agentic-app/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-agentic-app/guia/es/**
 
 ## En 2 minutos
 
 ```bash
-git clone https://github.com/linnoff88-dev/agentic-app
+git clone https://github.com/linnoff88-dev/arckhe-agentic-app
 cd agentic-app
 bash tests/run.sh                 # 104 checks, sin red -> última línea OK
 python3 -m agentic_app.demo       # corre los 5 workflows, genera saida/relatorio.html y saida/executivo.html
@@ -160,14 +160,14 @@ abajo**. Hacer clic en una barra, un día, una porción o una tarjeta agrega el 
 
 ## Dónde encaja
 
-agentic-app es la capa de **app + workflows de negocio**. No reemplaza a los otros dos kits ARCKHé AI, se apoya en ellos:
+agentic-app es la capa de **app + workflows de negocio**. No reemplaza a los otros dos kits ARCKHÉ AI, se apoya en ellos:
 
-- **[agentic-starter](https://github.com/linnoff88-dev/agentic-starter)** ([guía](https://linnoff88-dev.github.io/agentic-starter/guia/)) — el agente de la empresa en archivos: identidad, skills, reglas y medición. Responde "**quién** es el agente y cómo trabaja aquí".
-- **[arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-agent-runtime)** ([guía](https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/)) — cómo los agentes descubren, conectan y usan las herramientas que ya tienes. Responde "**por dónde** el agente llega a las herramientas".
+- **[agentic-starter](https://github.com/linnoff88-dev/agentic-starter)** ([guía](https://linnoff88-dev.github.io/arckhe-agentic-app/guia/)) — el agente de la empresa en archivos: identidad, skills, reglas y medición. Responde "**quién** es el agente y cómo trabaja aquí".
+- **[arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-agent-runtime)** ([guía](https://linnoff88-dev.github.io/arckhe-agentic-app/guia/)) — cómo los agentes descubren, conectan y usan las herramientas que ya tienes. Responde "**por dónde** el agente llega a las herramientas".
 - **agentic-app** (este) — la aplicación que usa la persona de negocio: pantalla, workflow fijo, política en código, aprobación y auditoría. Responde "**qué resultado** gana la empresa y cómo corre todos los días".
 
 ## Licencia
 
 MIT. Los datos, las personas y el manual de RR. HH. del ejemplo son ficticios.
 
-ARCKHé AI.CLUB · https://linnoff88-dev.github.io
+ARCKHÉ AI.CLUB · https://linnoff88-dev.github.io/arckhe-agentic-app

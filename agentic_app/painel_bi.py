@@ -76,10 +76,10 @@ def ativos(url: Url, rotulos: dict):
 
 
 CSS = """
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;
 --ok:#4ade80;--warn:#f59e0b;--bad:#f87171;--on:#1a1206;--fill:#FACC15}
-@media (prefers-color-scheme: light){:root{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;
---mut:#5b5b68;--amb:#a16207;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}
+@media (prefers-color-scheme: light){:root{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;
+--mut:#5b5b68;--amb:#AA85B1;--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif}
 a{color:inherit}

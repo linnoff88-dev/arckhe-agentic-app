@@ -46,7 +46,7 @@ Entregue: versão 1.3.0 publicada (commit 2892072, push feito). Critério de pro
 - Worktrees / branches abertos: nenhum
 
 ## Perguntas abertas e adiados
-- Aberta: publicar a novidade 1.3.0 no portal (linnoff88-dev.github.io)? — o usuário ainda não pediu
+- Aberta: publicar a novidade 1.3.0 no portal (https://linnoff88-dev.github.io/arckhe-agentic-app)? — o usuário ainda não pediu
 
 ## Próxima ação exata
 Nada pendente. Se o usuário pedir: atualizar o portal com a 1.3.0 (skill atualiza-portal; precisa da confirmação dele).

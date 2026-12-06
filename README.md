@@ -165,4 +165,4 @@ O agentic-app é a camada **app + workflows de negócio**. Ele não substitui os
 
 MIT. Dados, pessoas e manual de RH do exemplo são fictícios.
 
-ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-agentic-app
+ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-agentic-app/
